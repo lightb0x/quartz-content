@@ -2,7 +2,6 @@
 # whoami
 - Myeonghwan AHN
 - Ph.D candidate at [CMALab, SNUCSE](https://cmalab.snu.ac.kr/)
-- 
 
 - [gh](https://github.com/lightb0x)
 - [linkedin](www.linkedin.com/in/명환-안-0b5865236)
