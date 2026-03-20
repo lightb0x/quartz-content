@@ -1,4 +1,6 @@
 
+My project in 2023
+
 # Prerequisite
 “Hardware system design (4190.309A)” is a course in SNUCSE, covering hardware-software co-design: specifically custom accelerator for neural network.
 
@@ -8,7 +10,7 @@ Tech stack covered
 - Verilog (Vivado)
 - FPGA (Xilinx Zedboard)
 
-# In 2023
+# What I did in 2023
 Refactored to
 - focus on instruction set and compiler
 - be sustainable with open source
