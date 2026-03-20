@@ -4,7 +4,7 @@
 - Ph.D candidate at [CMALab, SNUCSE](https://cmalab.snu.ac.kr/)
 
 - [gh](https://github.com/lightb0x)
-- [linkedin](www.linkedin.com/in/명환-안-0b5865236)
+- [linkedin](https://www.linkedin.com/in/명환-안-0b5865236)
 - [google scholar](https://scholar.google.com/citations?user=ZgYgIU4AAAAJ)
 - [orcid](https://orcid.org/0000-0001-9490-3822)
 
