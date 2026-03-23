@@ -57,7 +57,7 @@ Only simple ones
 - `/compact`
 
 # Mode
-- Plan: cannot write
+- Plan: read-only
 - Build: write
 
 # Reference
