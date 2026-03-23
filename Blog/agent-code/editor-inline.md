@@ -23,23 +23,6 @@ Additionally, as many hand-coding problems are “simpler”
 - faster
 
 # Workflow
-## code with inline agent
-```mermaid
-flowchart LR
-  subgraph editor
-    direction LR
-    code --> try_run
-    try_run -->|runs OK| code
-    try_run -->|fails| ask
-    ask --> code
-  end
-```
-
-Specifically for Zed editor:
-- `cmd + r` to open up agent panel
-- `cmd + n` to start new session
-- set `agent.tool_permissions.default = "allow"`
-
 ## Conventional coding (baseline)
 ```mermaid
 flowchart LR
@@ -60,3 +43,19 @@ The “browser” part is not efficient:
   - Browser does not know your context
   - You need to compress your problem in short
 
+## code with inline agent
+```mermaid
+flowchart LR
+  subgraph editor
+    direction LR
+    code --> try_run
+    try_run -->|runs OK| code
+    try_run -->|fails| ask
+    ask --> code
+  end
+```
+
+Specifically for Zed editor:
+- `cmd + r` to open up agent panel
+- `cmd + n` to start new session
+- set `agent.tool_permissions.default = "allow"`
