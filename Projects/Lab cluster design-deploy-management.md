@@ -9,10 +9,11 @@ CMALab has quite a lot of compute resources: 9 racks across 3 sites.
 
 # Till 2023
 Compute resource of our lab was quite ancient:
-- only L2 switches, static IP for each server
+- only L2 switches, public and static IP for each node
 - no security
   - ssh access with (shared and short) password
   - no bastion host
+- shared storage: 2 NAS with single 1GbE each
 - manual ownership control by a single person
 
 # What I did in 2024
@@ -31,7 +32,8 @@ Designed and deployed network for the cluster in our lab
 
 ## Storage
 - Deployed all-flash Ceph storage cluster in data fabric
-- Whole rack, 10 nodes, 4+2 EC, 70 TiB
+  - Whole rack, 10 nodes, 4+2 EC, 70 TiB
+- Upgraded NAS: 10GbE card, 1GbE x4 LACP, NVMe SSD cache
 
 ## Management
 Deployed management system for the whole cluster
