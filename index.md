@@ -28,6 +28,3 @@
   - Jan 2020 - Feb 2020: Internship at cloud management group, Samsung Electronics
 - Aug 2017 - Jul 2019: Served as an airman in ROKAF
 - Mar 2015 - Jul 2017: Undergraduate at Dept. of Computer Science and Engineering, Seoul National University
-
-# Article
-- [[Blog/agent-code]]
