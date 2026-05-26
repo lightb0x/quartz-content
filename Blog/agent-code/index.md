@@ -3,8 +3,10 @@ author: lightb0x
 ---
 
 # Prerequisite
-- [[Blog/agent-code/strength-and-weakness]]
+- [[Blog/agent-code/license]]
 - [[Blog/agent-code/privacy-terms-of-service]]
+
+- [[Blog/agent-code/strength-and-weakness]]
 
 - [[Blog/agent-code/opencode-basics]]
 - [[Blog/agent-code/silverbullet-md]]

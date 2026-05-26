@@ -31,4 +31,3 @@ In short:
 - 5-year retention
   - Consumer user if opt-in [here](https://claude.ai/settings/data-privacy-controls)
   - Use my code to train Claude
-
