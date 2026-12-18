@@ -57,13 +57,10 @@ If it has been provoked, the patent may become unenforceable.
 
 Usage of AI implies that the method is provoked to someone who does not have non-disclosure agreement (NDA).
 
-Furthermore, if your plan does not support data processor addendum (DPA), the usage of AI can be hard to justify.
-
 # Action items
 - Review your ToS. AI models can do that for you.
 - If you’re doing works on inventions and patents,
   - document your use of AI as much as possible (how much of the work is invented by you, vs. AI model?)
-  - stick to plans that support DPA in the least
   - locally host the model if possible
 - If your patent pending work might have been contaminated
   - thoroughly review your use of AI
