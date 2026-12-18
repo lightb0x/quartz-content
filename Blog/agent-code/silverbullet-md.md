@@ -7,8 +7,6 @@ because your coding experience will shift
 - from code editor
 - to markdown editor
 
-[[Blog/agent-code/silverbullet-md/features]]
-
 # Tryout
 - Visit [silverbullet doc](https://silverbullet.md/) (which is silverbullet instance)
 - OR, launch your own, following [`docker compose`](https://silverbullet.md/Install/Docker@2752)

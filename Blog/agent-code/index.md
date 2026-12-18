@@ -2,18 +2,10 @@
 author: lightb0x
 ---
 
-# Prerequisite
+# Related docs
 - [[Blog/agent-code/license]]
 - [[Blog/agent-code/privacy-terms-of-service]]
-
-- [[Blog/agent-code/strength-and-weakness]]
-
-- [[Blog/agent-code/opencode-basics]]
 - [[Blog/agent-code/silverbullet-md]]
-
-# Workflow
-- [[Blog/agent-code/agentic-coding]]
-- [[Blog/agent-code/editor-inline]]
 
 # Takeaway
 ## Shift your habit
@@ -38,6 +30,3 @@ I believe:
 
 **recommended reading**
 - [who owns code?](https://www.scrum.org/resources/blog/who-owns-code)
-
-# Others
-[[Blog/agent-code/history]]
