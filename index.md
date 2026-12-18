@@ -10,7 +10,7 @@
 
 # Publication
 **concept**
-- Differentiable, Stable and Efficient Floating-Point Quantization [ICLR 2026 withdraw](https://openreview.net/forum?id=K05emrAWGe)
+- Gaussian Weight Sampling for Scalable, Efficient and Stable Pseudo-Quantization Training [arXiv:2505.11170](https://arxiv.org/abs/2505.11170)
 
 **published**
 - NIPQ: Noise proxy-based Integrated Pseudo-Quantization [10.1109/CVPR52729.2023.00375](https://doi.ieeecomputersociety.org/10.1109/CVPR52729.2023.00375)
