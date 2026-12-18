@@ -22,7 +22,7 @@
 - [[Projects/TinyML trash image classification]]
   
 # Timeline
-- Sep 2021 - now: Ph.D candidate at CMALab, Seoul National University
+- Sep 2021 - today (as of writing): Ph.D candidate at CMALab, Seoul National University
 - Aug 2019 - Aug 2021: Undergraduate at Dept. of Computer Science and Engineering, Seoul National University
   - Dec 2020 - Aug 2021: Internship at CMALab, Seoul National University
   - Jan 2020 - Feb 2020: Internship at cloud management group, Samsung Electronics
